@@ -11,8 +11,8 @@ In this wiki page, we will elaborate on the algorithms that work on the graph, t
 ##### `shortest_path()`: Returns the shortest path from node id1 to node id2 using [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm) .
 ##### 
 
-##### `TSP()`Finds the shortest path that visits all the nodes in the list using [Depth-first search algorithm (DFS) .](https://en.wikipedia.org/wiki/Depth-first_search).
-##### `centerPoint()`Finds the node that has the shortest distance to it's farthest node. 
+##### `TSP()`Finds the shortest path that visits all the nodes in the list using [Depth-first search algorithm (DFS)](https://en.wikipedia.org/wiki/Depth-first_search).
+##### `centerPoint()`Finds the node that has the shortest distance to it's farthest node using hat distance that [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm) returns. 
 
 
 ## We did tests on each class
