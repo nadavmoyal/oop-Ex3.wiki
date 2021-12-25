@@ -1,5 +1,3 @@
-![alt text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUC7G6cLvCjY5-Sq4vRcieUJc_O4KjwMl8NQEKDTrAElDHc2178puykOjpVgY8XRASD_M&usqp=CAU)
-
 Welcome to our first python project.In this project We built a platform that represents a weighted directional graph in python.
 In this wiki page, we will elaborate on the algorithms that work on the graph, their runtimes on large-scale graphs, and also illustrate the graphs using a platform called "Plot".
 
