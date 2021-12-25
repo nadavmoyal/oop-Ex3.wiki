@@ -1,8 +1,8 @@
 Welcome to our first python project.In this project We built a platform that represents a weighted directional graph in python.
-In this wiki page, we will elaborate on the algorithms that work on the graph, their runtimes on large-scale graphs, and also illustrate the graphs using a platform called "Plot".
+In this wiki page, we will elaborate on the algorithms that work on the graph, their runtimes on large-scale graphs, and also illustrate the graphs using a platform called "Plot" using the library [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
 
 
-## The algotithms:
+## The algorithms:
 #### Details of the algorithms that operate on the weighted directed graphs.
 #### In this project we focused on 3 algorithmic operations that operate on the graphs.
  
@@ -13,9 +13,9 @@ In this wiki page, we will elaborate on the algorithms that work on the graph, t
 ##### `centerPoint()`Finds the node that has the shortest distance to it's farthest node using hat distance that [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm) returns. 
 
 
-## We did tests on each class
 
-## Second part - GUI visualization:
+
+## plot visualization:
 
 |          class                  | Details                             | 
 | --------------------------------|:--------------------------------------:| 
