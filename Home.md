@@ -14,9 +14,15 @@ In this wiki page, we will elaborate on the algorithms that work on the graph, t
 
 
 
-##outputs:
-##Visualization of the graph:
-![](file:///C:/%D7%A0%D7%93%D7%91/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D/%D7%AA%D7%A9%D7%A4%D7%91/%D7%AA%D7%9B%D7%A0%D7%95%D7%AA%20%D7%9E%D7%95%D7%A0%D7%97%D7%94%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/%D7%9B%D7%9C%20%D7%9E%D7%99%D7%A0%D7%99%20%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9C%D7%A8%D7%99%D7%93%D7%9E%D7%99/%D7%9B%D7%9C%20%D7%9E%D7%99%D7%A0%D7%99%20%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9C%D7%A8%D7%99%D7%93%D7%9E%D7%99/check2.png)
+## outputs:
+## Visualization of the graph:
+RAM - 20.0 GB
+| 1000V, 9000E | 10000V, 90000E | 100000V, 2000000E |  
+|:---------:|:---------:|:---------:| 
+|![1_000](https://user-images.githubusercontent.com/79272744/147395246-b4c37d2a-7737-4db6-a6d3-ea573094ec38.png)| ![10_000](https://user-images.githubusercontent.com/79272744/147395250-b8d1fd52-4cee-4c49-9f89-97bdff483134.png)| ![100_000](https://user-images.githubusercontent.com/79272744/147395252-166fb6be-bbb6-4f85-a398-be461cccdbfc.png)|
+
+
+
 
 ## Diagram of the project  ==== NEED TO CHANGE=====: 
 (It is recommended to zoom in.)
