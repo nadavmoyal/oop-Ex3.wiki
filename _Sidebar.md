@@ -1,0 +1,1 @@
+![](https://techscience.com/ueditor/files/TSP_CSSE_36-1/TSP_CSSE_14376/TSP_CSSE_14376/images/fig-2.png)
