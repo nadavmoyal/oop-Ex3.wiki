@@ -1,4 +1,4 @@
-Welcome to our first python project.In this project We built a platform that represents a weighted directional graph in python.
+Welcome to our first python project.In this project We built a platform that represents a [weighted directed graph](https://en.wikipedia.org/wiki/Directed_graph) in python.
 In this wiki page, we will elaborate on the algorithms that work on the graph, their runtimes on large-scale graphs, and also illustrate the graphs using a platform called "Plot" using the library [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
 
 
@@ -16,22 +16,13 @@ In this wiki page, we will elaborate on the algorithms that work on the graph, t
 
 ## outputs:
 ## Visualization of the graph:
-| A1 | A2 | check2 from the main |  
-|:---------:|:---------:|:---------:| 
-|![A1](https://user-images.githubusercontent.com/79272744/147393215-5ea779af-e80b-4d52-ba75-bf679b49b0c3.png)|![A2](https://user-images.githubusercontent.com/79272744/147393213-8c57b7e4-214f-4919-8ab9-b6605d4a14e5.png)|![check2](https://user-images.githubusercontent.com/79272744/147393275-5adb067d-66ae-463b-a80e-c43ef9d335c2.png)|
-
-
-## Diagram of the project: 
-| Node | GraphInterface | GraphAlgoInterface |  
-|:---------:|:---------:|:---------:| 
-| ![Node](https://user-images.githubusercontent.com/79272744/147393118-d5cd11db-c9a1-4ad9-a087-90c87bea0994.png)| ![GrapgInterface](https://user-images.githubusercontent.com/79272744/147393123-e0e9fe75-4b39-4d93-b36b-30e42862d03b.png)|![GraphAlgoInterface](https://user-images.githubusercontent.com/79272744/147393124-2df8a214-35c3-4c3d-9fb0-a71906e09685.png)|
-
-
-
-
-
-
-
+| A1 | 
+|:---------:|
+|![A1](https://user-images.githubusercontent.com/79272744/147393215-5ea779af-e80b-4d52-ba75-bf679b49b0c3.png)|
+| A2 | 
+![A2](https://user-images.githubusercontent.com/79272744/147393213-8c57b7e4-214f-4919-8ab9-b6605d4a14e5.png)|
+| check2 | 
+![check2](https://user-images.githubusercontent.com/79272744/147393275-5adb067d-66ae-463b-a80e-c43ef9d335c2.png)|
 
 ## Run Time:
 #### Computer specifications:
@@ -43,25 +34,10 @@ RAM - 20.0 GB
 |:---------:|:---------:|:---------:| 
 |![1_000](https://user-images.githubusercontent.com/79272744/147395246-b4c37d2a-7737-4db6-a6d3-ea573094ec38.png)| ![10_000](https://user-images.githubusercontent.com/79272744/147395250-b8d1fd52-4cee-4c49-9f89-97bdff483134.png)| ![100_000](https://user-images.githubusercontent.com/79272744/147395252-166fb6be-bbb6-4f85-a398-be461cccdbfc.png)|
 
+## Diagram of the project: 
+| Node | GraphInterface | GraphAlgoInterface |  
+|:---------:|:---------:|:---------:| 
+| ![Node](https://user-images.githubusercontent.com/79272744/147393118-d5cd11db-c9a1-4ad9-a087-90c87bea0994.png)| ![GrapgInterface](https://user-images.githubusercontent.com/79272744/147393123-e0e9fe75-4b39-4d93-b36b-30e42862d03b.png)|![GraphAlgoInterface](https://user-images.githubusercontent.com/79272744/147393124-2df8a214-35c3-4c3d-9fb0-a71906e09685.png)|
 
 
-
-## Diagram of the project  ==== NEED TO CHANGE=====: 
-(It is recommended to zoom in.)
-![Ex2](https://user-images.githubusercontent.com/79272744/145713175-c69f347b-c187-4c20-adfc-91cd1e0b90e9.png)
-
-### RunTime  ==== NEED TO CHANGE=====:
-1000V , 10000E :
-building graph - 1.76 sec
-,isconnected - 0.3 sec
-,remove - 0.26 sec
-,shortpathdist - 0.31 sec 
-
-10000V , 100000E :
-building graph - 4.44 sec
-,shortpathdist - 0.31 sec
-
-100000V, 1000000E :
-building graph - 19 sec
-,shortpathdist - 0.35 sec
 
