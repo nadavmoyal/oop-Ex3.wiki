@@ -14,16 +14,9 @@ In this wiki page, we will elaborate on the algorithms that work on the graph, t
 
 
 
-
-## plot visualization:
-
-|          class                  | Details                             | 
-| --------------------------------|:--------------------------------------:| 
-|`NewPanel`,`NewFrame`|A classes that contains all the functions and calculations in order to display the graph and algorithms clearly on the screen.| 
-
-## matplotlib visualization -G1.json ==== NEED TO CHANGE=====:
-<img width="941" alt="‏‏Ex2GUI" src="https://user-images.githubusercontent.com/93326335/145728834-d757b6f7-267b-4ec1-88c5-b63603baf70e.PNG">
-
+##outputs:
+##Visualization of the graph:
+![](file:///C:/%D7%A0%D7%93%D7%91/%D7%9C%D7%99%D7%9E%D7%95%D7%93%D7%99%D7%9D/%D7%AA%D7%A9%D7%A4%D7%91/%D7%AA%D7%9B%D7%A0%D7%95%D7%AA%20%D7%9E%D7%95%D7%A0%D7%97%D7%94%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/%D7%9B%D7%9C%20%D7%9E%D7%99%D7%A0%D7%99%20%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9C%D7%A8%D7%99%D7%93%D7%9E%D7%99/%D7%9B%D7%9C%20%D7%9E%D7%99%D7%A0%D7%99%20%D7%AA%D7%9E%D7%95%D7%A0%D7%95%D7%AA%20%D7%9C%D7%A8%D7%99%D7%93%D7%9E%D7%99/check2.png)
 
 ## Diagram of the project  ==== NEED TO CHANGE=====: 
 (It is recommended to zoom in.)
