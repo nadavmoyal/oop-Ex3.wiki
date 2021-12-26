@@ -1,7 +1,9 @@
 Welcome to our first python project.In this project We built a platform that represents a [weighted directed graph](https://en.wikipedia.org/wiki/Directed_graph) in python.
 In this wiki page, we will elaborate on the algorithms that work on the graph, their runtimes on large-scale graphs, and also illustrate the graphs using a platform called "Plot" using the library [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
+
 Authors:
 >Yehonatan Barel
+>
 >Nadav Moyal
 
 ## The algorithms:
